@@ -59,7 +59,7 @@ catalog:
   '@types/html-minifier-terser': ^7.0.2
   '@types/lodash.clonedeep': ^4.5.9
   '@types/markdown-it': ^14.1.2
-  '@types/node': ^24.10.12
+  '@types/node': ^25.4.0
   '@types/nprogress': ^0.2.3
   '@types/postcss-import': ^14.0.3
   '@types/qrcode': ^1.5.6
